@@ -1,6 +1,6 @@
 # Imaging Problem List exemplar
 
-This repository specifies the Imaging Problem List (IPL) data model and holds one synthetic patient built to it. It accompanies the paper "The Imaging Problem List: A Data Model for Longitudinal Tracking of Imaging Findings" by Michael Hood, Dorothy A. Sippo, Stacy D. O'Connor, Neil Bhatia, Joel K. R. Samuel, Kevin O'Donnell, and Tarik Alkasab, in the Journal of Imaging Informatics in Medicine. Nothing here describes a real patient.
+This repository specifies the Imaging Problem List (IPL) data model and holds one synthetic patient built to it. It accompanies the paper "The Imaging Problem List: A Data Model for Longitudinal Tracking of Imaging Findings" by Michael Hood, Dorothy A. Sippo, Stacy D. O'Connor, Neil Bhatia, Joel K. R. Samuel, Kevin O'Donnell, and Tarik Alkasab, published in the Journal of Imaging Informatics in Medicine on December 9, 2026 ([10.1007/s10278-026-02616-5](https://doi.org/10.1007/s10278-026-02616-5)). Nothing here describes a real patient.
 
 ## The model
 
@@ -89,4 +89,6 @@ The code is licensed under the Apache License 2.0, in the `LICENSE` file, and th
 
 ## Citation
 
-Zenodo archives each release under the DOI [10.5281/zenodo.24444002](https://doi.org/10.5281/zenodo.24444002), which resolves to the newest version. Version 2.0.0, the release the paper describes, is [10.5281/zenodo.24444003](https://doi.org/10.5281/zenodo.24444003). For the citation, see the `CITATION.cff` file.
+If you use this repository, cite the paper: Hood M, Sippo DA, O'Connor SD, Bhatia N, Samuel JKR, O'Donnell K, Alkasab T. The Imaging Problem List: A Data Model for Longitudinal Tracking of Imaging Findings. J Imaging Inform Med. 2026. https://doi.org/10.1007/s10278-026-02616-5
+
+Zenodo archives each release under the DOI [10.5281/zenodo.24444002](https://doi.org/10.5281/zenodo.24444002), which resolves to the newest version. Version 2.0.0, the release the paper describes, is [10.5281/zenodo.24444003](https://doi.org/10.5281/zenodo.24444003). The `CITATION.cff` file holds both citations in machine-readable form.

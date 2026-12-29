@@ -39,7 +39,11 @@ authors:
 preferred-citation:
   type: article
   title: "The Imaging Problem List: A Data Model for Longitudinal Tracking of Imaging Findings"
-  doi: 10.5281/zenodo.21689078
+  journal: Journal of Imaging Informatics in Medicine
+  issn: 2948-2933
+  doi: 10.1007/s10278-026-02616-5
+  url: https://doi.org/10.1007/s10278-026-02616-5
+  date-published: "2026-12-09"
   year: 2026
   authors:
     - family-names: Hood
